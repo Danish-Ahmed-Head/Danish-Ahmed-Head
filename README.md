@@ -9,6 +9,7 @@ I ship production software end to end: database schema and security model, conta
 - **Barakah Abaya** - a live e-commerce platform I built solo on Next.js 16, React 19, TypeScript, Payload CMS v3 and PostgreSQL. Hardened checkout, eight third-party integrations, a security audit with 31 verified fixes, 56 Playwright end-to-end tests and 245 Vitest tests. (Private client repository.)
 - **Agent Core** - a portable multi-agent LLM framework of my own design (Python, MCP v2): provider router with cascading fallback, checkpointed execution that resumes after a power cut, bi-temporal memory and a deterministic honesty gate. (Private repository.)
 - **US travel-guide publisher (client)** - WooCommerce storefront and data pipelines for a travel-guide catalogue, plus OpenClaw, a 24/7 Claude-powered publishing assistant: all 27 contracted deliverables in 3 days against a 2-week estimate.
+- **DataRaasta** - a private file-sharing web app on Google Drive (Cloudflare Workers, D1, React, Google OAuth): invited members upload from the browser straight into the owner's Drive, with resumable transfers and the owner's token stored encrypted. (Private repository.)
 - **WhatsApp AI agent for a Latvian e-commerce client** - n8n and Meta WhatsApp Cloud API: lead qualification, live stock lookup, PDF offers and human handoff.
 - **Blink** - a RAG policy assistant with a locally run LLM (FAISS and LLaMA Phi-3), among the top five final-year projects at KIET.
 - **Karachi AQI forecasting** - a serverless ML pipeline (Hopsworks, GitHub Actions), Ridge Regression R-squared 0.741.
@@ -27,7 +28,7 @@ TypeScript, Next.js, React, Python, FastAPI, PostgreSQL, Docker, n8n, Claude and
 
 ## Education
 
-B.S. Computer Science, KIET (CGPA 3.53/4.0; coursework completed Fall 2025, degree pending clearance).
+B.S. Computer Science, KIET (coursework completed Fall 2025).
 
 ## Contact
 
