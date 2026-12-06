@@ -31,7 +31,7 @@ TypeScript, Next.js, React, Python, FastAPI, PostgreSQL, Docker, n8n, Claude and
 
 ## Education
 
-B.S. Computer Science, KIET (coursework completed Fall 2025).
+B.S. Computer Science, KIET (degree awarded February 2026).
 
 ## Contact
 
