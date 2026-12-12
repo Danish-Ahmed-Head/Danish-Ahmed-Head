@@ -11,7 +11,7 @@ I ship production software end to end: database schema and security model, conta
 - **US travel-guide publisher (client, [steviejtravel.com](https://steviejtravel.com))** - WooCommerce storefront and data pipelines for a travel-guide catalogue, plus OpenClaw, a 24/7 Claude-powered publishing assistant: all 27 contracted deliverables in 3 days against a 2-week estimate.
 - **DataRaasta** - a private file-sharing web app on Google Drive (Cloudflare Workers, D1, React, Google OAuth): invited members upload from the browser straight into the owner's Drive, with resumable transfers and the owner's token stored encrypted. (Private repository.)
 - **WhatsApp AI agent for a Latvian e-commerce client** - n8n and Meta WhatsApp Cloud API: lead qualification, live stock lookup, PDF offers and human handoff.
-- **Blink** - a RAG policy assistant with a locally run LLM (FAISS and Phi-3 via llama.cpp), among the top five final-year projects at KIET.
+- **Blink** - a RAG policy assistant with a locally run LLM (FAISS and Phi-3 via llama.cpp), 3rd of the top five final-year projects at KIET (2025).
 - **Web development for clients** - [wbbre.com](https://wbbre.com) and [whiteweldfoundation.org](https://whiteweldfoundation.org) (2025, interface design by a designer) and [storybookhomesnj.com](https://storybookhomesnj.com) (2026).
 - **Karachi AQI forecasting** - a serverless ML pipeline (Hopsworks, GitHub Actions), Ridge Regression R-squared 0.741.
 
